@@ -1,5 +1,13 @@
 # 🍷 Wine Quality Prediction App
 
+## Application Preview
+
+### Home Page
+![Home Page](screenshot1.png)
+
+### Prediction Result
+![Prediction Result](screenshot2.png)
+
 A Machine Learning project that predicts whether a wine is Good Quality or Bad Quality using physicochemical properties.
 
 ## Features
